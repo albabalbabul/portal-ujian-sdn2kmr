@@ -26,28 +26,28 @@
   </script>
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-  <style>
+ <style>
     :root {
-      --primary: #1d4ed8;
-      --primary-dark: #1e3a8a;
-      --primary-light: #dbeafe;
-      --secondary: #0284c7;
-      --success: #16a34a;
+      --primary: #3b76c4;
+      --primary-dark: #1d2458;
+      --primary-light: #e6effa;
+      --secondary: #f2b71d;
+      --success: #167a3e;
       --success-light: #dcfce7;
-      --warning: #d97706;
-      --warning-light: #fef3c7;
-      --danger: #dc2626;
+      --warning: #ea5b0c;
+      --warning-light: #ffedd5;
+      --danger: #d91c1c;
       --danger-light: #fee2e2;
-      --bg-body: #f1f5f9;
+      --bg-body: #f4f7fb;
       --bg-card: #ffffff;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
+      --text-main: #1d2458;
+      --text-muted: #5a6882;
+      --border: #dce4f0;
       --sidebar-width: 270px;
       --radius: 12px;
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
-      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
-      --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.14);
+      --shadow-sm: 0 1px 3px rgba(29, 36, 88, 0.08);
+      --shadow-md: 0 4px 12px rgba(29, 36, 88, 0.08);
+      --shadow-lg: 0 12px 28px rgba(29, 36, 88, 0.14);
     }
 
     * {
@@ -2499,11 +2499,11 @@
           </div>
           <div class="form-group">
             <label>Username Login *</label>
-            <input type="hidden" id="mdlTchUser" class="form-control" value="${escapeHtml(t.Username || '')}" required>
+            <input type="text" id="mdlTchUser" class="form-control" value="${escapeHtml(t.Username || '')}" required>
           </div>
           <div class="form-group">
             <label>Password ${teacherId ? '(Kosongkan jika tidak diubah)' : '*'}</label>
-            <input type="hidden" id="mdlTchPass" class="form-control" placeholder="${teacherId ? 'Biarkan kosong jika tetap' : 'Masukkan password'}">
+            <input type="password" id="mdlTchPass" class="form-control" placeholder="${teacherId ? 'Biarkan kosong jika tetap' : 'Masukkan password'}">
           </div>
           <div class="form-group">
             <label>Nomor HP / WhatsApp</label>
